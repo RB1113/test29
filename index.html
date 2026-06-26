@@ -1,0 +1,139 @@
+<!-- ⭐ FULL PAGE LAYOUT ⭐ -->
+<div class="page">
+
+    <!-- ⭐ LEFT SCORING PANEL ⭐ -->
+    <div class="scoring-panel">
+        <h2>VIEW POINT PLACEMENT</h2>
+
+        <div class="placement">
+            <p>1st — 65</p>
+            <p>2nd — 56</p>
+            <p>3rd — 52</p>
+            <p>4th — 48</p>
+            <p>5th — 44</p>
+        </div>
+
+        <h3>ELIMINATION POINTS</h3>
+        <p>Per Elim: <strong>2</strong></p>
+    </div>
+
+    <!-- ⭐ RIGHT LEADERBOARD ⭐ -->
+    <div class="leaderboard-container">
+        <table class="leaderboard">
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Players</th>
+                    <th>Kills</th>
+                    <th>Matches</th>
+                    <th>Wins</th>
+                    <th>Points</th>
+                </tr>
+            </thead>
+
+            <tbody id="leaderboardBody">
+
+                <!-- REAL RANKS 1–12 -->
+                <tr><td>1</td><td>ROMASboty!</td><td>14</td><td>1</td><td>1</td><td>93</td></tr>
+                <tr><td>2</td><td>lamine yum yum</td><td>27</td><td>4</td><td>1</td><td>84</td></tr>
+                <tr><td>3</td><td>bobbyy28!!</td><td>9</td><td>1</td><td>1</td><td>74</td></tr>
+                <tr><td>4</td><td>titox14</td><td>17</td><td>2</td><td>1</td><td>70</td></tr>
+                <tr><td>5</td><td>El.grande Pikbot</td><td>13</td><td>1</td><td>1</td><td>68</td></tr>
+                <tr><td>6</td><td>stubby_squish14</td><td>7</td><td>1</td><td>1</td><td>62</td></tr>
+                <tr><td>7</td><td>Lenkz.exe</td><td>6</td><td>1</td><td>1</td><td>56</td></tr>
+                <tr><td>8</td><td>Dzippy</td><td>10</td><td>2</td><td>1</td><td>54</td></tr>
+                <tr><td>9</td><td>el rickyshawn</td><td>6</td><td>1</td><td>1</td><td>52</td></tr>
+                <tr><td>10</td><td>Lennox 9</td><td>10</td><td>2</td><td>1</td><td>52</td></tr>
+                <tr><td>11</td><td>purky</td><td>10</td><td>2</td><td>1</td><td>48</td></tr>
+                <tr><td>12</td><td>ClipZ_Tommy</td><td>4</td><td>1</td><td>1</td><td>46</td></tr>
+
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<style>
+/* ⭐ PAGE LAYOUT ⭐ */
+.page {
+    display: flex;
+    gap: 20px;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* ⭐ LEFT PANEL ⭐ */
+.scoring-panel {
+    width: 200px;
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid rgba(255,255,255,0.1);
+}
+
+.scoring-panel h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.scoring-panel p {
+    margin: 5px 0;
+}
+
+/* ⭐ LEADERBOARD ⭐ */
+.leaderboard-container {
+    flex: 1;
+    max-height: 600px;
+    overflow-y: scroll;
+    border: 2px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+/* ⭐ HIDE SCROLLBAR ⭐ */
+.leaderboard-container::-webkit-scrollbar {
+    display: none;
+}
+.leaderboard-container {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.leaderboard {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.leaderboard th {
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    font-size: 16px;
+}
+
+.leaderboard td {
+    padding: 8px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.leaderboard tr:nth-child(even) {
+    background: rgba(255,255,255,0.03);
+}
+</style>
+
+<script>
+// ⭐ AUTO‑GENERATE RANKS 13–100 ⭐
+const tbody = document.getElementById("leaderboardBody");
+
+for (let rank = 13; rank <= 100; rank++) {
+    const row = document.createElement("tr");
+    row.innerHTML = `
+        <td>${rank}</td>
+        <td>Your Name</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+    `;
+    tbody.appendChild(row);
+}
+</script>
